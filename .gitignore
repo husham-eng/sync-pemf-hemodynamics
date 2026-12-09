@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+single_run.png
+single_run_metrics.csv
+diameter.csv
+profile.csv
+.DS_Store

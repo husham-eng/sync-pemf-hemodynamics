@@ -16,5 +16,8 @@ keywords:
   - hemodynamics
   - lumped-parameter model
   - cardiac synchronization
-# After the first Zenodo release, add the DOI here:
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.25012083
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25012083
+    description: "Zenodo archive (all versions)"

@@ -1,5 +1,7 @@
 # sync-pemf-hemodynamics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012083.svg)](https://doi.org/10.5281/zenodo.25012083)
+
 Cardiac-synchronised pulsed electromagnetic field (PEMF, 10–50 mT) therapy for peripheral circulatory disease: hemodynamic simulation, ESP32 bench firmware and vessel-diameter analysis tools.
 
 > **Scope.** The simulation does **not** predict what a magnetic field does to a vessel. It takes the vessel dilation that is *measured* on the bench (ex-vivo arteries) as input and computes what that dilation does to blood flow, pressure, vascular resistance and wall shear stress in a healthy and a stenosed leg.
@@ -51,7 +53,7 @@ Bench prototype and ex-vivo validation plan: https://claude.ai/artifact/34mbhpcS
 
 ## How to cite
 
-Citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json) (used by Zenodo when a GitHub release is archived). The archived DOI will be added here after the first release.
+Citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json) (used by Zenodo when a GitHub release is archived). Archived on Zenodo: [doi:10.5281/zenodo.25012083](https://doi.org/10.5281/zenodo.25012083).
 
 ## License
 

@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Saied
     given-names: Husham
+    orcid: "https://orcid.org/0000-0001-7642-5791"
     affiliation: "Department of Biomedical Technology, Prince Sultan Military College of Health Sciences, Saudi Arabia"
 repository-code: "https://github.com/husham-eng/sync-pemf-hemodynamics"
 license: MIT

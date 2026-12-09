@@ -1,0 +1,281 @@
+case,mode,dilation_pct,metric,change_pct
+healthy,tonic (sustained),0,Q_calf_mlmin,0.0
+healthy,tonic (sustained),2.5,Q_calf_mlmin,9.265805191164054
+healthy,tonic (sustained),5.0,Q_calf_mlmin,19.02817716878725
+healthy,tonic (sustained),7.5,Q_calf_mlmin,29.28204816990627
+healthy,tonic (sustained),10.0,Q_calf_mlmin,40.01981021892326
+healthy,tonic (sustained),12.5,Q_calf_mlmin,51.23093507694542
+healthy,tonic (sustained),15.0,Q_calf_mlmin,62.902276164673204
+healthy,tonic (sustained),0,R_calf_PRU,0.0
+healthy,tonic (sustained),2.5,R_calf_PRU,-8.589002725189427
+healthy,tonic (sustained),5.0,R_calf_PRU,-16.191650258676415
+healthy,tonic (sustained),7.5,R_calf_PRU,-22.940714909414417
+healthy,tonic (sustained),10.0,R_calf_PRU,-28.94871580874061
+healthy,tonic (sustained),12.5,R_calf_PRU,-34.31116539777857
+healthy,tonic (sustained),15.0,R_calf_PRU,-39.10956807210211
+healthy,tonic (sustained),0,P_ankle_sys_mmHg,0.0
+healthy,tonic (sustained),2.5,P_ankle_sys_mmHg,-0.3778508907257293
+healthy,tonic (sustained),5.0,P_ankle_sys_mmHg,-0.7780087290991324
+healthy,tonic (sustained),7.5,P_ankle_sys_mmHg,-1.2006652499580581
+healthy,tonic (sustained),10.0,P_ankle_sys_mmHg,-1.645861695280939
+healthy,tonic (sustained),12.5,P_ankle_sys_mmHg,-2.113622243291857
+healthy,tonic (sustained),15.0,P_ankle_sys_mmHg,-2.6038190233914054
+healthy,tonic (sustained),0,WSS_POP_mean_Pa,0.0
+healthy,tonic (sustained),2.5,WSS_POP_mean_Pa,9.265738176585204
+healthy,tonic (sustained),5.0,WSS_POP_mean_Pa,19.028099060704985
+healthy,tonic (sustained),7.5,WSS_POP_mean_Pa,29.28195372711849
+healthy,tonic (sustained),10.0,WSS_POP_mean_Pa,40.01971651805913
+healthy,tonic (sustained),12.5,WSS_POP_mean_Pa,51.23086570500485
+healthy,tonic (sustained),15.0,WSS_POP_mean_Pa,62.90219997561844
+healthy,tonic (sustained),0,ABI_proxy,0.0
+healthy,tonic (sustained),2.5,ABI_proxy,-0.3778508907257321
+healthy,tonic (sustained),5.0,ABI_proxy,-0.7780087290991428
+healthy,tonic (sustained),7.5,ABI_proxy,-1.2006652499580381
+healthy,tonic (sustained),10.0,ABI_proxy,-1.6458616952809246
+healthy,tonic (sustained),12.5,ABI_proxy,-2.1136222432918674
+healthy,tonic (sustained),15.0,ABI_proxy,-2.603819023391397
+healthy,"synchronised, best timing",0,Q_calf_mlmin,0.0
+healthy,"synchronised, best timing",2.5,Q_calf_mlmin,2.0551416122817616
+healthy,"synchronised, best timing",5.0,Q_calf_mlmin,4.19820341198578
+healthy,"synchronised, best timing",7.5,Q_calf_mlmin,6.428787404234944
+healthy,"synchronised, best timing",10.0,Q_calf_mlmin,8.746521373016323
+healthy,"synchronised, best timing",12.5,Q_calf_mlmin,11.150405283965625
+healthy,"synchronised, best timing",15.0,Q_calf_mlmin,13.639278668578637
+healthy,"synchronised, best timing",0,R_calf_PRU,0.0
+healthy,"synchronised, best timing",2.5,R_calf_PRU,-2.0396316084358066
+healthy,"synchronised, best timing",5.0,R_calf_PRU,-4.080810822269537
+healthy,"synchronised, best timing",7.5,R_calf_PRU,-6.118051254106226
+healthy,"synchronised, best timing",10.0,R_calf_PRU,-8.14636611317396
+healthy,"synchronised, best timing",12.5,R_calf_PRU,-10.16069592947421
+healthy,"synchronised, best timing",15.0,R_calf_PRU,-12.156449429192598
+healthy,"synchronised, best timing",0,P_ankle_sys_mmHg,0.0
+healthy,"synchronised, best timing",2.5,P_ankle_sys_mmHg,-0.15201609994384147
+healthy,"synchronised, best timing",5.0,P_ankle_sys_mmHg,-0.3091091542300052
+healthy,"synchronised, best timing",7.5,P_ankle_sys_mmHg,-0.4648475552264353
+healthy,"synchronised, best timing",10.0,P_ankle_sys_mmHg,-0.6148817396046472
+healthy,"synchronised, best timing",12.5,P_ankle_sys_mmHg,-0.7695276311361603
+healthy,"synchronised, best timing",15.0,P_ankle_sys_mmHg,-0.9152028190326617
+healthy,"synchronised, best timing",0,WSS_POP_mean_Pa,0.0
+healthy,"synchronised, best timing",2.5,WSS_POP_mean_Pa,2.0551307433660297
+healthy,"synchronised, best timing",5.0,WSS_POP_mean_Pa,4.198189461278453
+healthy,"synchronised, best timing",7.5,WSS_POP_mean_Pa,6.428792203839563
+healthy,"synchronised, best timing",10.0,WSS_POP_mean_Pa,8.746468905447987
+healthy,"synchronised, best timing",12.5,WSS_POP_mean_Pa,11.15041525298805
+healthy,"synchronised, best timing",15.0,WSS_POP_mean_Pa,13.639303023118991
+healthy,"synchronised, best timing",0,ABI_proxy,0.0
+healthy,"synchronised, best timing",2.5,ABI_proxy,-0.15201609994383178
+healthy,"synchronised, best timing",5.0,ABI_proxy,-0.30910915423000307
+healthy,"synchronised, best timing",7.5,ABI_proxy,-0.46484755522643806
+healthy,"synchronised, best timing",10.0,ABI_proxy,-0.6148817396046415
+healthy,"synchronised, best timing",12.5,ABI_proxy,-0.7695276311361676
+healthy,"synchronised, best timing",15.0,ABI_proxy,-0.9152028190326681
+healthy,"synchronised, worst timing",0,Q_calf_mlmin,0.0
+healthy,"synchronised, worst timing",2.5,Q_calf_mlmin,1.0235391418811333
+healthy,"synchronised, worst timing",5.0,Q_calf_mlmin,2.0892963535082396
+healthy,"synchronised, worst timing",7.5,Q_calf_mlmin,3.197354491036408
+healthy,"synchronised, worst timing",10.0,Q_calf_mlmin,4.347300892391971
+healthy,"synchronised, worst timing",12.5,Q_calf_mlmin,5.538457311316507
+healthy,"synchronised, worst timing",15.0,Q_calf_mlmin,6.770817878300947
+healthy,"synchronised, worst timing",0,R_calf_PRU,0.0
+healthy,"synchronised, worst timing",2.5,R_calf_PRU,-1.0261840993702909
+healthy,"synchronised, worst timing",5.0,R_calf_PRU,-2.0728306955829625
+healthy,"synchronised, worst timing",7.5,R_calf_PRU,-3.138084900249958
+healthy,"synchronised, worst timing",10.0,R_calf_PRU,-4.219702277929945
+healthy,"synchronised, worst timing",12.5,R_calf_PRU,-5.315224805478702
+healthy,"synchronised, worst timing",15.0,R_calf_PRU,-6.422913769494161
+healthy,"synchronised, worst timing",0,P_ankle_sys_mmHg,0.0
+healthy,"synchronised, worst timing",2.5,P_ankle_sys_mmHg,-0.043246444001039865
+healthy,"synchronised, worst timing",5.0,P_ankle_sys_mmHg,-0.08835455871702559
+healthy,"synchronised, worst timing",7.5,P_ankle_sys_mmHg,-0.13533880664849268
+healthy,"synchronised, worst timing",10.0,P_ankle_sys_mmHg,-0.18416124314021012
+healthy,"synchronised, worst timing",12.5,P_ankle_sys_mmHg,-0.23479047568594444
+healthy,"synchronised, worst timing",15.0,P_ankle_sys_mmHg,-0.2872358615900634
+healthy,"synchronised, worst timing",0,WSS_POP_mean_Pa,0.0
+healthy,"synchronised, worst timing",2.5,WSS_POP_mean_Pa,1.0234638363993653
+healthy,"synchronised, worst timing",5.0,WSS_POP_mean_Pa,2.0892921832934532
+healthy,"synchronised, worst timing",7.5,WSS_POP_mean_Pa,3.1973466298254802
+healthy,"synchronised, worst timing",10.0,WSS_POP_mean_Pa,4.347260567201806
+healthy,"synchronised, worst timing",12.5,WSS_POP_mean_Pa,5.538396535665137
+healthy,"synchronised, worst timing",15.0,WSS_POP_mean_Pa,6.770739438735888
+healthy,"synchronised, worst timing",0,ABI_proxy,0.0
+healthy,"synchronised, worst timing",2.5,ABI_proxy,-0.04324644400104532
+healthy,"synchronised, worst timing",5.0,ABI_proxy,-0.08835455871702044
+healthy,"synchronised, worst timing",7.5,ABI_proxy,-0.13533880664847997
+healthy,"synchronised, worst timing",10.0,ABI_proxy,-0.1841612431402056
+healthy,"synchronised, worst timing",12.5,ABI_proxy,-0.23479047568593628
+healthy,"synchronised, worst timing",15.0,ABI_proxy,-0.28723586159005976
+healthy,unsynchronised (random timing),0,Q_calf_mlmin,0.0
+healthy,unsynchronised (random timing),2.5,Q_calf_mlmin,1.395752701844925
+healthy,unsynchronised (random timing),5.0,Q_calf_mlmin,2.850081866243556
+healthy,unsynchronised (random timing),7.5,Q_calf_mlmin,4.362908661936588
+healthy,unsynchronised (random timing),10.0,Q_calf_mlmin,5.933873305008087
+healthy,unsynchronised (random timing),12.5,Q_calf_mlmin,7.562335640118674
+healthy,unsynchronised (random timing),15.0,Q_calf_mlmin,9.2476290060943
+healthy,unsynchronised (random timing),0,R_calf_PRU,0.0
+healthy,unsynchronised (random timing),2.5,R_calf_PRU,-1.392971554257984
+healthy,unsynchronised (random timing),5.0,R_calf_PRU,-2.8017146719863995
+healthy,unsynchronised (random timing),7.5,R_calf_PRU,-4.223042405144431
+healthy,unsynchronised (random timing),10.0,R_calf_PRU,-5.65369527642987
+healthy,unsynchronised (random timing),12.5,R_calf_PRU,-7.0903574442986
+healthy,unsynchronised (random timing),15.0,R_calf_PRU,-8.529922779480557
+healthy,unsynchronised (random timing),0,P_ankle_sys_mmHg,0.0
+healthy,unsynchronised (random timing),2.5,P_ankle_sys_mmHg,-0.05916055442371848
+healthy,unsynchronised (random timing),5.0,P_ankle_sys_mmHg,-0.12024198540422594
+healthy,unsynchronised (random timing),7.5,P_ankle_sys_mmHg,-0.1827072594324327
+healthy,unsynchronised (random timing),10.0,P_ankle_sys_mmHg,-0.24616246208565531
+healthy,unsynchronised (random timing),12.5,P_ankle_sys_mmHg,-0.3111275340991424
+healthy,unsynchronised (random timing),15.0,P_ankle_sys_mmHg,-0.3760403085103086
+healthy,unsynchronised (random timing),0,WSS_POP_mean_Pa,0.0
+healthy,unsynchronised (random timing),2.5,WSS_POP_mean_Pa,1.3957215580417812
+healthy,unsynchronised (random timing),5.0,WSS_POP_mean_Pa,2.8500536141489774
+healthy,unsynchronised (random timing),7.5,WSS_POP_mean_Pa,4.3628692412019
+healthy,unsynchronised (random timing),10.0,WSS_POP_mean_Pa,5.933837049626647
+healthy,unsynchronised (random timing),12.5,WSS_POP_mean_Pa,7.562297774184344
+healthy,unsynchronised (random timing),15.0,WSS_POP_mean_Pa,9.247584780279123
+healthy,unsynchronised (random timing),0,ABI_proxy,0.0
+healthy,unsynchronised (random timing),2.5,ABI_proxy,-0.05916055442371455
+healthy,unsynchronised (random timing),5.0,ABI_proxy,-0.12024198540422534
+healthy,unsynchronised (random timing),7.5,ABI_proxy,-0.18270725943239396
+healthy,unsynchronised (random timing),10.0,ABI_proxy,-0.24616246208566714
+healthy,unsynchronised (random timing),12.5,ABI_proxy,-0.31112753409914784
+healthy,unsynchronised (random timing),15.0,ABI_proxy,-0.37604030851031406
+PAD,tonic (sustained),0,Q_calf_mlmin,0.0
+PAD,tonic (sustained),2.5,Q_calf_mlmin,7.431017377103279
+PAD,tonic (sustained),5.0,Q_calf_mlmin,14.94554885631231
+PAD,tonic (sustained),7.5,Q_calf_mlmin,22.502974777685637
+PAD,tonic (sustained),10.0,Q_calf_mlmin,30.063271782972596
+PAD,tonic (sustained),12.5,Q_calf_mlmin,37.58794364019613
+PAD,tonic (sustained),15.0,Q_calf_mlmin,45.04080567597691
+PAD,tonic (sustained),0,R_calf_PRU,0.0
+PAD,tonic (sustained),2.5,R_calf_PRU,-8.58908704708742
+PAD,tonic (sustained),5.0,R_calf_PRU,-16.191738258767696
+PAD,tonic (sustained),7.5,R_calf_PRU,-22.940852945733155
+PAD,tonic (sustained),10.0,R_calf_PRU,-28.94887371960756
+PAD,tonic (sustained),12.5,R_calf_PRU,-34.31134157858944
+PAD,tonic (sustained),15.0,R_calf_PRU,-39.10974433094414
+PAD,tonic (sustained),0,P_ankle_sys_mmHg,0.0
+PAD,tonic (sustained),2.5,P_ankle_sys_mmHg,-1.9218586919900618
+PAD,tonic (sustained),5.0,P_ankle_sys_mmHg,-3.906785731567096
+PAD,tonic (sustained),7.5,P_ankle_sys_mmHg,-5.946472947209864
+PAD,tonic (sustained),10.0,P_ankle_sys_mmHg,-8.030453732886231
+PAD,tonic (sustained),12.5,P_ankle_sys_mmHg,-10.147795080835206
+PAD,tonic (sustained),15.0,P_ankle_sys_mmHg,-12.28707639568168
+PAD,tonic (sustained),0,WSS_POP_mean_Pa,0.0
+PAD,tonic (sustained),2.5,WSS_POP_mean_Pa,7.43101249506341
+PAD,tonic (sustained),5.0,WSS_POP_mean_Pa,14.945540636676682
+PAD,tonic (sustained),7.5,WSS_POP_mean_Pa,22.50296786120255
+PAD,tonic (sustained),10.0,WSS_POP_mean_Pa,30.06326088555259
+PAD,tonic (sustained),12.5,WSS_POP_mean_Pa,37.58793957689867
+PAD,tonic (sustained),15.0,WSS_POP_mean_Pa,45.04078510982079
+PAD,tonic (sustained),0,ABI_proxy,0.0
+PAD,tonic (sustained),2.5,ABI_proxy,-1.9218586919900669
+PAD,tonic (sustained),5.0,ABI_proxy,-3.9067857315670844
+PAD,tonic (sustained),7.5,ABI_proxy,-5.94647294720987
+PAD,tonic (sustained),10.0,ABI_proxy,-8.030453732886235
+PAD,tonic (sustained),12.5,ABI_proxy,-10.147795080835207
+PAD,tonic (sustained),15.0,ABI_proxy,-12.287076395681678
+PAD,"synchronised, best timing",0,Q_calf_mlmin,0.0
+PAD,"synchronised, best timing",2.5,Q_calf_mlmin,1.224928816875453
+PAD,"synchronised, best timing",5.0,Q_calf_mlmin,2.4966083923491045
+PAD,"synchronised, best timing",7.5,Q_calf_mlmin,3.814360838830654
+PAD,"synchronised, best timing",10.0,Q_calf_mlmin,5.177303926202507
+PAD,"synchronised, best timing",12.5,Q_calf_mlmin,6.58432612227341
+PAD,"synchronised, best timing",15.0,Q_calf_mlmin,8.034070515143492
+PAD,"synchronised, best timing",0,R_calf_PRU,0.0
+PAD,"synchronised, best timing",2.5,R_calf_PRU,-1.4804113970290775
+PAD,"synchronised, best timing",5.0,R_calf_PRU,-2.981942408649007
+PAD,"synchronised, best timing",7.5,R_calf_PRU,-4.501236311870277
+PAD,"synchronised, best timing",10.0,R_calf_PRU,-6.034851348223169
+PAD,"synchronised, best timing",12.5,R_calf_PRU,-7.5792946087842825
+PAD,"synchronised, best timing",15.0,R_calf_PRU,-9.131044127689572
+PAD,"synchronised, best timing",0,P_ankle_sys_mmHg,0.0
+PAD,"synchronised, best timing",2.5,P_ankle_sys_mmHg,-0.3588978249183135
+PAD,"synchronised, best timing",5.0,P_ankle_sys_mmHg,-0.7021347210352804
+PAD,"synchronised, best timing",7.5,P_ankle_sys_mmHg,-1.0275067243270064
+PAD,"synchronised, best timing",10.0,P_ankle_sys_mmHg,-1.3356774765148038
+PAD,"synchronised, best timing",12.5,P_ankle_sys_mmHg,-1.6261362159089323
+PAD,"synchronised, best timing",15.0,P_ankle_sys_mmHg,-1.9046863446951618
+PAD,"synchronised, best timing",0,WSS_POP_mean_Pa,0.0
+PAD,"synchronised, best timing",2.5,WSS_POP_mean_Pa,1.2249269103437805
+PAD,"synchronised, best timing",5.0,WSS_POP_mean_Pa,2.4965998778118528
+PAD,"synchronised, best timing",7.5,WSS_POP_mean_Pa,3.814356402563871
+PAD,"synchronised, best timing",10.0,WSS_POP_mean_Pa,5.177298118972502
+PAD,"synchronised, best timing",12.5,WSS_POP_mean_Pa,6.584326419753289
+PAD,"synchronised, best timing",15.0,WSS_POP_mean_Pa,8.034117802802598
+PAD,"synchronised, best timing",0,ABI_proxy,0.0
+PAD,"synchronised, best timing",2.5,ABI_proxy,-0.3588978249183111
+PAD,"synchronised, best timing",5.0,ABI_proxy,-0.7021347210352693
+PAD,"synchronised, best timing",7.5,ABI_proxy,-1.027506724327011
+PAD,"synchronised, best timing",10.0,ABI_proxy,-1.3356774765147938
+PAD,"synchronised, best timing",12.5,ABI_proxy,-1.6261362159089199
+PAD,"synchronised, best timing",15.0,ABI_proxy,-1.9046863446951696
+PAD,"synchronised, worst timing",0,Q_calf_mlmin,0.0
+PAD,"synchronised, worst timing",2.5,Q_calf_mlmin,1.0245306243112005
+PAD,"synchronised, worst timing",5.0,Q_calf_mlmin,2.0884043815093314
+PAD,"synchronised, worst timing",7.5,Q_calf_mlmin,3.191146152969154
+PAD,"synchronised, worst timing",10.0,Q_calf_mlmin,4.3320741599492285
+PAD,"synchronised, worst timing",12.5,Q_calf_mlmin,5.510349604645834
+PAD,"synchronised, worst timing",15.0,Q_calf_mlmin,6.724866314722254
+PAD,"synchronised, worst timing",0,R_calf_PRU,0.0
+PAD,"synchronised, worst timing",2.5,R_calf_PRU,-1.2795704486325743
+PAD,"synchronised, worst timing",5.0,R_calf_PRU,-2.582210305101464
+PAD,"synchronised, worst timing",7.5,R_calf_PRU,-3.9052620688575335
+PAD,"synchronised, worst timing",10.0,R_calf_PRU,-5.245930094996477
+PAD,"synchronised, worst timing",12.5,R_calf_PRU,-6.601342672501166
+PAD,"synchronised, worst timing",15.0,R_calf_PRU,-7.968502968708616
+PAD,"synchronised, worst timing",0,P_ankle_sys_mmHg,0.0
+PAD,"synchronised, worst timing",2.5,P_ankle_sys_mmHg,-0.4066438368126119
+PAD,"synchronised, worst timing",5.0,P_ankle_sys_mmHg,-0.8308521308797269
+PAD,"synchronised, worst timing",7.5,P_ankle_sys_mmHg,-1.2725474488897852
+PAD,"synchronised, worst timing",10.0,P_ankle_sys_mmHg,-1.7315868634447187
+PAD,"synchronised, worst timing",12.5,P_ankle_sys_mmHg,-2.207737345125275
+PAD,"synchronised, worst timing",15.0,P_ankle_sys_mmHg,-2.7007190086578623
+PAD,"synchronised, worst timing",0,WSS_POP_mean_Pa,0.0
+PAD,"synchronised, worst timing",2.5,WSS_POP_mean_Pa,1.0245256659739517
+PAD,"synchronised, worst timing",5.0,WSS_POP_mean_Pa,2.088397128184448
+PAD,"synchronised, worst timing",7.5,WSS_POP_mean_Pa,3.1911477837916014
+PAD,"synchronised, worst timing",10.0,WSS_POP_mean_Pa,4.332075016173768
+PAD,"synchronised, worst timing",12.5,WSS_POP_mean_Pa,5.510352696653522
+PAD,"synchronised, worst timing",15.0,WSS_POP_mean_Pa,6.724898288842753
+PAD,"synchronised, worst timing",0,ABI_proxy,0.0
+PAD,"synchronised, worst timing",2.5,ABI_proxy,-0.40664383681261407
+PAD,"synchronised, worst timing",5.0,ABI_proxy,-0.8308521308797238
+PAD,"synchronised, worst timing",7.5,ABI_proxy,-1.272547448889791
+PAD,"synchronised, worst timing",10.0,ABI_proxy,-1.7315868634447154
+PAD,"synchronised, worst timing",12.5,ABI_proxy,-2.2077373451252815
+PAD,"synchronised, worst timing",15.0,ABI_proxy,-2.7007190086578716
+PAD,unsynchronised (random timing),0,Q_calf_mlmin,0.0
+PAD,unsynchronised (random timing),2.5,Q_calf_mlmin,1.1277408588740436
+PAD,unsynchronised (random timing),5.0,Q_calf_mlmin,2.2985340136443924
+PAD,unsynchronised (random timing),7.5,Q_calf_mlmin,3.5118004806663485
+PAD,unsynchronised (random timing),10.0,Q_calf_mlmin,4.766744917974072
+PAD,unsynchronised (random timing),12.5,Q_calf_mlmin,6.062382301816288
+PAD,unsynchronised (random timing),15.0,Q_calf_mlmin,7.3975096555328586
+PAD,unsynchronised (random timing),0,R_calf_PRU,0.0
+PAD,unsynchronised (random timing),2.5,R_calf_PRU,-1.3817175320671733
+PAD,unsynchronised (random timing),5.0,R_calf_PRU,-2.7854927275411243
+PAD,unsynchronised (random timing),7.5,R_calf_PRU,-4.208319498357314
+PAD,unsynchronised (random timing),10.0,R_calf_PRU,-5.647071398954178
+PAD,unsynchronised (random timing),12.5,R_calf_PRU,-7.098564674407669
+PAD,unsynchronised (random timing),15.0,R_calf_PRU,-8.559559526495882
+PAD,unsynchronised (random timing),0,P_ankle_sys_mmHg,0.0
+PAD,unsynchronised (random timing),2.5,P_ankle_sys_mmHg,-0.2959785377335589
+PAD,unsynchronised (random timing),5.0,P_ankle_sys_mmHg,-0.6000229186187591
+PAD,unsynchronised (random timing),7.5,P_ankle_sys_mmHg,-0.91134157628299
+PAD,unsynchronised (random timing),10.0,P_ankle_sys_mmHg,-1.2293156812091564
+PAD,unsynchronised (random timing),12.5,P_ankle_sys_mmHg,-1.552595775270433
+PAD,unsynchronised (random timing),15.0,P_ankle_sys_mmHg,-1.88083882688237
+PAD,unsynchronised (random timing),0,WSS_POP_mean_Pa,0.0
+PAD,unsynchronised (random timing),2.5,WSS_POP_mean_Pa,1.1277382307570172
+PAD,unsynchronised (random timing),5.0,WSS_POP_mean_Pa,2.2985274014047437
+PAD,unsynchronised (random timing),7.5,WSS_POP_mean_Pa,3.5117968946806246
+PAD,unsynchronised (random timing),10.0,WSS_POP_mean_Pa,4.7667402582272915
+PAD,unsynchronised (random timing),12.5,WSS_POP_mean_Pa,6.062378830498387
+PAD,unsynchronised (random timing),15.0,WSS_POP_mean_Pa,7.397515160045973
+PAD,unsynchronised (random timing),0,ABI_proxy,0.0
+PAD,unsynchronised (random timing),2.5,ABI_proxy,-0.2959785377335861
+PAD,unsynchronised (random timing),5.0,ABI_proxy,-0.6000229186187561
+PAD,unsynchronised (random timing),7.5,ABI_proxy,-0.9113415762829857
+PAD,unsynchronised (random timing),10.0,ABI_proxy,-1.2293156812091892
+PAD,unsynchronised (random timing),12.5,ABI_proxy,-1.5525957752704338
+PAD,unsynchronised (random timing),15.0,ABI_proxy,-1.8808388268823684

@@ -1,0 +1,41 @@
+Verification: max relative change with refined solver = 0.001 %
+
+== healthy: n = 40 virtual limbs, dilation 10 % ==
+  baseline calf flow 75.0 +/- 0.0 ml/min; ABI-like 1.13 +/- 0.06
+  Q_calf_mlmin       tonic    +39.68 +/-  1.60 %  [+36.61, +42.25]
+  Q_calf_mlmin       sync      +8.83 +/-  0.80 %  [+7.67, +10.41]
+  Q_calf_mlmin       random    +5.82 +/-  0.20 %  [+5.45, +6.16]
+  R_calf_PRU         tonic    -28.75 +/-  0.73 %  [-29.96, -27.29]
+  R_calf_PRU         sync      -8.21 +/-  0.67 %  [-9.50, -7.22]
+  R_calf_PRU         random    -5.55 +/-  0.16 %  [-5.82, -5.25]
+  P_ankle_sys_mmHg   tonic     -1.75 +/-  0.36 %  [-2.35, -1.19]
+  P_ankle_sys_mmHg   sync      -1.21 +/-  0.52 %  [-2.20, -0.24]
+  P_ankle_sys_mmHg   random    -0.25 +/-  0.05 %  [-0.34, -0.16]
+  ABI_proxy          tonic     -1.75 +/-  0.36 %  [-2.35, -1.19]
+  ABI_proxy          sync      -1.21 +/-  0.52 %  [-2.20, -0.24]
+  ABI_proxy          random    -0.25 +/-  0.05 %  [-0.34, -0.16]
+  WSS_POP_mean_Pa    tonic    +39.68 +/-  1.60 %  [+36.61, +42.25]
+  WSS_POP_mean_Pa    sync      +8.83 +/-  0.80 %  [+7.67, +10.41]
+  WSS_POP_mean_Pa    random    +5.82 +/-  0.20 %  [+5.45, +6.16]
+  sync - random calf-flow gain: +3.00 +/- 0.73 percentage points (paired t = 25.94, p = 3.3e-26); range [+1.66, +4.91]
+  best start phase: median 0.20, range 0.10-0.30
+
+== pad: n = 40 virtual limbs, dilation 10 % ==
+  baseline calf flow 60.5 +/- 9.7 ml/min; ABI-like 0.67 +/- 0.15
+  Q_calf_mlmin       tonic    +30.04 +/-  7.42 %  [+17.33, +38.94]
+  Q_calf_mlmin       sync      +5.34 +/-  1.33 %  [+3.18, +7.24]
+  Q_calf_mlmin       random    +4.69 +/-  0.96 %  [+2.99, +5.78]
+  R_calf_PRU         tonic    -28.74 +/-  0.93 %  [-29.87, -26.62]
+  R_calf_PRU         sync      -6.20 +/-  0.45 %  [-7.15, -5.60]
+  R_calf_PRU         random    -5.60 +/-  0.20 %  [-5.84, -5.16]
+  P_ankle_sys_mmHg   tonic     -7.80 +/-  4.02 %  [-14.76, -2.83]
+  P_ankle_sys_mmHg   sync      -1.06 +/-  0.60 %  [-2.05, -0.20]
+  P_ankle_sys_mmHg   random    -1.21 +/-  0.69 %  [-2.44, -0.41]
+  ABI_proxy          tonic     -7.80 +/-  4.02 %  [-14.76, -2.83]
+  ABI_proxy          sync      -1.06 +/-  0.60 %  [-2.05, -0.20]
+  ABI_proxy          random    -1.21 +/-  0.69 %  [-2.44, -0.41]
+  WSS_POP_mean_Pa    tonic    +30.04 +/-  7.42 %  [+17.33, +38.94]
+  WSS_POP_mean_Pa    sync      +5.34 +/-  1.33 %  [+3.18, +7.24]
+  WSS_POP_mean_Pa    random    +4.69 +/-  0.96 %  [+2.99, +5.78]
+  sync - random calf-flow gain: +0.65 +/- 0.48 percentage points (paired t = 8.58, p = 1.6e-10); range [+0.11, +1.84]
+  best start phase: median 0.30, range 0.20-0.40

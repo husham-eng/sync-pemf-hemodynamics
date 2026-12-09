@@ -73,7 +73,7 @@ _GMIN, _GMAX = _G.min(), _G.max()
 class LimbModel:
     def __init__(self, hr=70.0, p_sys=130.0, p_dia=80.0, inlet_csv=None,
                  stenosis=0.0, sten_len_cm=3.0, sten_seg="SFA",
-                 conduit_dilation=0.0, conduit_seg=None):
+                 conduit_dilation=0.0, conduit_seg=None, r_col_pru=None):
         self.T = 60.0 / hr
         self.rho, self.mu = BLOOD["rho"], BLOOD["mu"]
         self.p_sys, self.p_dia = p_sys * MMHG, p_dia * MMHG
@@ -114,6 +114,10 @@ class LimbModel:
             self.r_throat = r0 * (1 - stenosis)
         else:
             self.r_throat = None
+
+        # ---- optional collateral pathway around the stenosis (CFA node -> POP node),
+        #      purely resistive, r_col_pru in mmHg.s/ml (None = no collateral)
+        self.r_col = None if r_col_pru is None else r_col_pru * MMHG / 1e-6
 
         # ---- terminal beds, calibrated on the HEALTHY limb so that resting flows match targets
         self.term = [i for i, s in enumerate(SEGMENTS) if s[4] is not None]
@@ -164,6 +168,8 @@ class LimbModel:
         Ct = np.array([self.Ct[i] for i in term])
         tpos = {i: k for k, i in enumerate(term)}
 
+        icfa, ipop, rcol = self.idx["CFA"], self.idx["POP"], self.r_col
+
         def rhs(t, y):
             Q, P, Pt = y[:n], y[n:2 * n], y[2 * n:2 * n + m]
             d_now = y[-1] if use_filter else dil.command(t, self.T)
@@ -176,6 +182,11 @@ class LimbModel:
                 if i in tpos:
                     qout += (P[i] - Pt[tpos[i]]) / R1[tpos[i]]
                 dy[n + i] = (Q[i] - qout) / C[i]
+            if rcol is not None:                     # collateral flow CFA -> POP
+                qc = (P[icfa] - P[ipop]) / rcol
+                dy[n + icfa] -= qc / C[icfa]
+                dy[n + ipop] += qc / C[ipop]
+            # NOTE: only R2 is changed by dilation; bed compliance Ct stays at its calibrated value
             r2 = np.where(treated, R2 / (1 + d_now) ** 4, R2)
             q1 = (np.array([P[i] for i in term]) - Pt) / R1
             dy[2 * n:2 * n + m] = (q1 - (Pt - P_VEN) / r2) / Ct

@@ -48,3 +48,11 @@ Full guide in Arabic: [`simulation/README_AR.md`](simulation/README_AR.md). Meth
 ## Design document
 
 Bench prototype and ex-vivo validation plan: https://claude.ai/artifact/34mbhpcS8h7H8mLvcrisjY
+
+## How to cite
+
+Citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json) (used by Zenodo when a GitHub release is archived). The archived DOI will be added here after the first release.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).

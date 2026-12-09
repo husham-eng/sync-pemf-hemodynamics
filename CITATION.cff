@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "sync-pemf-hemodynamics: lower-limb hemodynamic model and analysis code for cardiac-synchronized PEMF vasodilation"
+type: software
+authors:
+  - family-names: Saied
+    given-names: Husham
+    affiliation: "Department of Biomedical Technology, Prince Sultan Military College of Health Sciences, Saudi Arabia"
+repository-code: "https://github.com/husham-eng/sync-pemf-hemodynamics"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - pulsed electromagnetic field
+  - peripheral artery disease
+  - hemodynamics
+  - lumped-parameter model
+  - cardiac synchronization
+# After the first Zenodo release, add the DOI here:
+# doi: 10.5281/zenodo.XXXXXXX

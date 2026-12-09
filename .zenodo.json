@@ -1,0 +1,22 @@
+{
+  "title": "sync-pemf-hemodynamics: lower-limb hemodynamic model and analysis code for cardiac-synchronized PEMF vasodilation",
+  "description": "Open-source code accompanying the paper \"Cardiac-Synchronized Pulsed Electromagnetic Field Vasodilation Offers Little Hemodynamic Advantage in Peripheral Artery Disease: An In-Silico Study\". Contains a verified zero-dimensional (lumped RLC) model of the lower-limb arterial tree with superficial femoral stenosis and optional collateral path, the scripts that reproduce every simulation figure and table (run_study.py, uncertainty_study.py, revision2_study.py, field_estimate.py), firmware for the proposed ESP32 stimulation apparatus, and vessel-diameter analysis tools. No experimental data are included.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Saied, Husham",
+      "affiliation": "Department of Biomedical Technology, Prince Sultan Military College of Health Sciences, Saudi Arabia"
+    }
+  ],
+  "keywords": [
+    "pulsed electromagnetic field",
+    "peripheral artery disease",
+    "hemodynamics",
+    "lumped-parameter model",
+    "cardiac synchronization",
+    "uncertainty quantification"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

@@ -1,0 +1,60 @@
+Item,Qty,References,Value,Footprint,Section,Notes
+1,1,U1,ESP32-DevKitC-V4,ESP32-DevKitC-V4_Socket,MCU,ESP32 DevKitC V4 plugged into two 1x19 sockets
+2,1,J1,24V IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",POWER,24 V / 10 A supply
+3,1,F1,10A ATO mini,Fuseholder_Blade_Mini_Keystone_3568,POWER,
+4,1,D1,SB560 (5A),D_DO-201AD_P15.24mm_Horizontal,POWER,reverse-polarity protection
+5,1,J2,E-STOP (NC),"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",POWER,external NC mushroom E-stop in series with the coil/pump supply
+6,1,J3,BTS7960 B+/B-,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",POWER,power to the BTS7960 module
+7,1,C1,470uF 35V,CP_Radial_D10.0mm_P5.00mm,POWER,
+8,1,U2,R-78E5.0-1.0,Converter_DCDC_RECOM_R-78E-0.5_THT,POWER,24 V -> 5 V switching regulator (pin-compatible 1 A part)
+9,1,C2,10uF 50V,CP_Radial_D6.3mm_P2.50mm,POWER,
+10,1,C3,22uF 16V,CP_Radial_D5.0mm_P2.00mm,POWER,
+11,1,R1,2k2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,POWER,
+12,1,D2,GREEN 5V,LED_D3.0mm,POWER,
+13,1,R22,100k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,POWER,E-stop sense divider (24 V -> 2.6 V)
+14,1,R23,12k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,POWER,
+15,5,C8 C4 C5 C6 C7,100nF,C_Disc_D5.0mm_W2.5mm_P5.00mm,POWER,
+16,1,U3,74AHCT125,DIP-14_W7.62mm,DRIVE,"3.3 V -> 5 V buffer (use AHCT/HCT, not LS)"
+17,9,R2 R3 R4 R5 R6 R9 R11 R13 R15,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,DRIVE,boot-time pull-downs keep the coil off
+18,1,J4,BTS7960 CTRL,PinHeader_1x08_P2.54mm_Vertical,DRIVE,to BTS7960 module: RPWM LPWM R_EN L_EN R_IS L_IS VCC GND
+19,4,R7 R10 R12 R21,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,DRIVE,IS load; DNP if module already has one
+20,1,D3,1N4728A 3V3,D_DO-41_SOD81_P10.16mm_Horizontal,DRIVE,
+21,1,Q1,IRLZ44N,TO-220-3_Vertical,PUMP,
+22,1,R8,100,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,PUMP,
+23,1,D4,1N5822,D_DO-201AD_P15.24mm_Horizontal,PUMP,pump flyback
+24,1,J5,PUMP 24V,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",PUMP,24 V diaphragm pump
+25,1,J6,FROM BTS7960 OUT,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",COIL,BTS7960 M+ / M-
+26,1,J7,COIL A1 A2 B1 B2,"TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",COIL,"bifilar coil: winding A (A1-A2), winding B (B1-B2)"
+27,1,K1,G2RL-2 5VDC,Relay_DPDT_Omron_G2RL-2,COIL,"de-energised = ACTIVE (aiding), energised = SHAM (opposing)"
+28,1,Q2,BC337,TO-92_Inline,COIL,
+29,1,D5,1N4148,D_DO-35_SOD27_P7.62mm_Horizontal,COIL,
+30,1,J8,HALL DRV5055,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,SENSE,field probe at the vessel
+31,1,J9,P1 MPX5050,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,SENSE,upstream pressure
+32,2,R14 R16,20k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,SENSE,
+33,1,J10,P2 MPX5050,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,SENSE,downstream pressure
+34,1,J11,TEMP COIL,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,SENSE,DS18B20 on coil
+35,1,J12,TEMP BATH,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,SENSE,DS18B20 in bath / fluid
+36,3,R17 R18 R19,4k7,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,SENSE,
+37,1,J15,LOAD CELL HX711,PinSocket_1x04_P2.54mm_Vertical,SENSE,organ-bath force transducer
+38,1,J13,AD8232 ECG,PinSocket_1x06_P2.54mm_Vertical,SYNC,AD8232 module: GND 3.3V OUTPUT LO- LO+ SDN
+39,1,JP1,ECG SRC,PinHeader_1x03_P2.54mm_Vertical,SYNC,"1-2 = AD8232, 2-3 = internal synthetic ECG loop-back"
+40,1,J14,ECG SIM OUT,PinHeader_1x02_P2.54mm_Vertical,SYNC,synthetic ECG to scope / external device
+41,1,J16,PPG MAX30102,PinSocket_1x04_P2.54mm_Vertical,SYNC,pulse sensor (finger clip)
+42,1,R20,220,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,SYNC,
+43,1,J17,CAMERA LED,PinHeader_1x02_P2.54mm_Vertical,SYNC,LED placed inside the camera frame
+44,1,D6,RED STIM,LED_D3.0mm,SYNC,
+45,1,,"ESP32-DevKitC-V4 (38-pin, 25.4 mm row spacing)",off-board,MODULES,MCU module - check row spacing before ordering sockets
+46,2,,2x 1x19 female header 2.54 mm,off-board,MODULES,sockets for U1
+47,1,,BTS7960 43 A H-bridge module (IBT-2),off-board,MODULES,"coil driver, wired to J4 (8-pin) + J3/J6"
+48,1,,24 V 10 A DIN/benchtop supply,off-board,MODULES,J1
+49,1,,NC mushroom emergency stop (>=10 A),off-board,MODULES,J2
+50,1,,AD8232 ECG module + 3-lead cable + snap electrodes,off-board,MODULES,J13; use with ECG simulator by default
+51,1,,MAX30102 PPG module (finger clip),off-board,MODULES,J16 (I2C)
+52,1,,DRV5055A3 Hall sensor on 3-wire lead (+-85 mT at 3.3 V; A2 = +-42 mT),off-board,MODULES,"J8, at coil centre / vessel position"
+53,2,,MPX5050GP (or DP) pressure sensor,off-board,MODULES,"J9/J10, upstream / downstream of segment"
+54,2,,DS18B20 waterproof probe,off-board,MODULES,"J11 coil temp, J12 bath temp"
+55,1,,HX711 + 1-5 kg load cell (optional isometric ring tension),off-board,MODULES,J15
+56,1,,12-24 V peristaltic / gear pump,off-board,MODULES,J5
+57,1,,"Coil: 0.8 mm enamelled Cu, 500 turns x2 on iron core, or 600-turn bath solenoid",off-board,MODULES,J7 A1-A2 / B1-B2; bifilar for sham
+58,1,,USB camera (>=60 fps) + macro lens,off-board,MODULES,vessel diameter tracking; J17 LED in field of view
+59,1,,"Ribbon/Dupont leads, JST-XH 3-pin housings, M3 standoffs",off-board,MODULES,misc

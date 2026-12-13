@@ -1,0 +1,16 @@
+{
+  "_comment": "Blinded ex-vivo protocol. Each condition runs duration_s, separated by washout_s with the coil off, in a new random order in every block. The GUI writes the code->condition key to runs/<session>_KEY.json: keep it away from whoever scores the video until analysis is done.",
+  "setup": ["TRIG INT", "HR 72", "HRV 0", "B 30", "WIDTH 250", "SHAPE SQUARE", "ADAPT 0"],
+  "baseline_s": 300,
+  "duration_s": 180,
+  "washout_s": 300,
+  "blocks": 3,
+  "conditions": {
+    "C0_sham":           ["MODE SHAM"],
+    "C1_time_control":   ["MODE OFF"],
+    "C2_continuous":     ["MODE CONT"],
+    "C3_async_1.3Hz":    ["ASYNC 1.3", "MODE ASYNC"],
+    "C4_sync_systole":   ["DELAY 80", "MODE SYNC"],
+    "C5_sync_diastole":  ["DELAY 450", "MODE SYNC"]
+  }
+}

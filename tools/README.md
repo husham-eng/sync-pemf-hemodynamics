@@ -21,3 +21,15 @@ Converts `diameter.csv` into inputs for `simulation/limb_sim.py`: averaged % dil
 python dilation_to_profile.py diameter.csv --delay-ms 80 --rr-ms 833
 python ../simulation/limb_sim.py --case pad --mode sync --profile-csv profile.csv --tau <printed tau>
 ```
+
+## `bench_gui.py`
+Desktop control panel for the controller (Tkinter + matplotlib): mode and trigger buttons, field / timing settings, live plots of field, coil current, pressures and load, CSV recording with sample metadata, and a **blinded randomised protocol runner**.
+
+```
+python bench_gui.py --port COM5 --protocol protocol_example.json
+python bench_gui.py --port SIM        # practice without hardware
+```
+- `protocol_example.json`: baseline, then sham / time control / continuous / async / sync-systole / sync-diastole in a new random order in each block, with washouts. The conditions appear only as letter codes; the key is written to `runs/<session>_KEY.json`. Keep it from whoever scores the video until analysis is finished.
+- The GUI owns the serial port. Run the camera tracker with `--udp 127.0.0.1:5005` and the GUI forwards each per-beat metric to the controller for delay adaptation.
+
+![gui](../hardware/images/bench_gui.png)

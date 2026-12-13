@@ -1,0 +1,181 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1800' height='900' viewBox='0 0 1800 900'>
+<defs><marker id='ar' markerUnits='userSpaceOnUse' markerWidth='16' markerHeight='16' viewBox='0 0 10 10' refX='8' refY='5' orient='auto'>
+<path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker>
+<marker id='arb' markerWidth='10' markerHeight='10' refX='8' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#1565c0'/></marker>
+<linearGradient id='water' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d6f0ff'/><stop offset='1' stop-color='#9fd3f5'/></linearGradient>
+<linearGradient id='metal' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#eceff1'/><stop offset='1' stop-color='#b0bec5'/></linearGradient>
+</defs>
+<rect width='1800' height='900' fill='white'/>
+<text x='450' y='45' font-family='DejaVu Sans' font-size='24' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>A. Applicator options (المُطبِّقات)</text>
+<text x='1350' y='45' font-family='DejaVu Sans' font-size='24' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>B. Control box layout, front panel (اللوحة الأمامية)</text>
+<text x='450' y='95' font-family='DejaVu Sans' font-size='17' font-weight='bold' fill='#8d4a12' text-anchor='middle'>A1  Bath solenoid (recommended for 10–50 mT)</text>
+<rect x='130' y='130' width='640' height='180' rx='10' fill='url(#water)' stroke='#1976d2' stroke-width='3' />
+<circle cx='150' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='150' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='181' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='181' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='212' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='212' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='243' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='243' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='274' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='274' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='305' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='305' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='336' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='336' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='367' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='367' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='398' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='398' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='429' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='429' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='460' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='460' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='491' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='491' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='522' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='522' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='553' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='553' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='584' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='584' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='615' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='615' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='646' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='646' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='677' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='677' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='708' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='708' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='739' cy='118' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<circle cx='739' cy='322' r='10' fill='#c77c3a' stroke='#6d3b0b' stroke-width='2'/>
+<path d='M180,212 C300,200 600,200 720,212 L720,228 C600,240 300,240 180,228 z' fill='#e57373' stroke='#b71c1c' stroke-width='2'/>
+<path d='M160,160 L740,160' fill='none' stroke='#1565c0' stroke-width='2' stroke-dasharray='10,6' marker-end='url(#ar)'/>
+<path d='M160,185 L740,185' fill='none' stroke='#1565c0' stroke-width='2' stroke-dasharray='10,6' marker-end='url(#ar)'/>
+<path d='M160,255 L740,255' fill='none' stroke='#1565c0' stroke-width='2' stroke-dasharray='10,6' marker-end='url(#ar)'/>
+<path d='M160,280 L740,280' fill='none' stroke='#1565c0' stroke-width='2' stroke-dasharray='10,6' marker-end='url(#ar)'/>
+<text x='450' y='152' font-family='DejaVu Sans' font-size='13' font-weight='bold' fill='#0d47a1' text-anchor='middle'>B (axial, uniform over the vessel)</text>
+<text x='450' y='360' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>600 turns 0.8 mm Cu on a Ø60 mm PVC former; B ≈ μ₀·N·I / L ≈ 50 mT at 4 A, L = 60 mm</text>
+<text x='450' y='380' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>DS18B20 taped on the winding (J11): the firmware cuts the drive above 45 °C</text>
+<text x='450' y='400' font-family='DejaVu Sans' font-size='13' font-weight='bold' fill='#2e7d32' text-anchor='middle'>Sham: bifilar winding, relay K1 reverses half → same current and heat, ~0 field</text>
+<text x='450' y='460' font-family='DejaVu Sans' font-size='17' font-weight='bold' fill='#8d4a12' text-anchor='middle'>A2  Two opposed iron-core coils (existing design)</text>
+<rect x='150' y='500' width='190' height='120' fill='#9e9e9e' stroke='#424242' stroke-width='3' rx='4'/>
+<rect x='175.0' y='485.0' width='140' height='150' rx='6' fill='#f3e0c8' stroke='#8d4a12' stroke-width='2' /><line x1='182.77777777777777' y1='485.0' x2='182.77777777777777' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='198.33333333333334' y1='485.0' x2='198.33333333333334' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='213.88888888888889' y1='485.0' x2='213.88888888888889' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='229.44444444444446' y1='485.0' x2='229.44444444444446' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='245.0' y1='485.0' x2='245.0' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='260.55555555555554' y1='485.0' x2='260.55555555555554' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='276.1111111111111' y1='485.0' x2='276.1111111111111' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='291.6666666666667' y1='485.0' x2='291.6666666666667' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='307.22222222222223' y1='485.0' x2='307.22222222222223' y2='635.0' stroke='#b5651d' stroke-width='4'/>
+<rect x='560' y='500' width='190' height='120' fill='#9e9e9e' stroke='#424242' stroke-width='3' rx='4'/>
+<rect x='585.0' y='485.0' width='140' height='150' rx='6' fill='#f3e0c8' stroke='#8d4a12' stroke-width='2' /><line x1='592.7777777777778' y1='485.0' x2='592.7777777777778' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='608.3333333333334' y1='485.0' x2='608.3333333333334' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='623.8888888888889' y1='485.0' x2='623.8888888888889' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='639.4444444444445' y1='485.0' x2='639.4444444444445' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='655.0' y1='485.0' x2='655.0' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='670.5555555555555' y1='485.0' x2='670.5555555555555' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='686.1111111111111' y1='485.0' x2='686.1111111111111' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='701.6666666666666' y1='485.0' x2='701.6666666666666' y2='635.0' stroke='#b5651d' stroke-width='4'/><line x1='717.2222222222222' y1='485.0' x2='717.2222222222222' y2='635.0' stroke='#b5651d' stroke-width='4'/>
+<rect x='370' y='535' width='160' height='50' rx='8' fill='url(#water)' stroke='#1976d2' stroke-width='2'/>
+<ellipse cx='450' cy='560' rx='18' ry='18' fill='#e57373' stroke='#b71c1c' stroke-width='3'/>
+<text x='450' y='650' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>gap 40 mm: ≈ 5 mT at the vessel (midline); 10–50 mT only ≤5 mm from a pole face</text>
+<text x='450' y='670' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>cheaper, but field is weaker and non-uniform; use for the small-gap ring-segment chamber</text>
+<text x='450' y='730' font-family='DejaVu Sans' font-size='17' font-weight='bold' fill='#8d4a12' text-anchor='middle'>A3  Optional isometric ring segment (wire-myograph style)</text>
+<circle cx='450' cy='800' r='28' fill='none' stroke='#e57373' stroke-width='12'/>
+<path d='M450,772 L450,750 L650,750' fill='none' stroke='#424242' stroke-width='3'/>
+<path d='M450,828 L450,860' fill='none' stroke='#424242' stroke-width='3'/>
+<rect x='650' y='730' width='110' height='40' rx='4' fill='#b0bec5' stroke='#37474f' stroke-width='2' />
+<text x='705' y='756' font-family='DejaVu Sans' font-size='13' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>load cell</text>
+<text x='510' y='815' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#212121' text-anchor='start'>HX711 (J15): tension = dilation / constriction</text>
+<text x='510' y='835' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#212121' text-anchor='start'>viability first: KCl 60 mM, then acetylcholine</text>
+<rect x='960' y='90' width='780' height='420' rx='18' fill='#cfd8dc' stroke='#37474f' stroke-width='4' />
+<rect x='980' y='110' width='230' height='70' rx='6' fill='#263238' stroke='#000' stroke-width='2' />
+<text x='1095' y='142' font-family='DejaVu Sans' font-size='22' font-weight='bold' fill='#80cbc4' text-anchor='middle'>EMPULSE</text>
+<text x='1095' y='166' font-family='DejaVu Sans' font-size='12' font-weight='normal' fill='#b2dfdb' text-anchor='middle'>PEMF bench controller</text>
+<circle cx='1660' cy='170' r='40' fill='#d50000' stroke='#7f0000' stroke-width='4'/>
+<circle cx='1660' cy='170' r='54' fill='none' stroke='#ffd600' stroke-width='10'/>
+<text x='1660' y='250' font-family='DejaVu Sans' font-size='16' font-weight='bold' fill='#b71c1c' text-anchor='middle'>E-STOP</text>
+<circle cx='1260' cy='145' r='9' fill='#00e676'/>
+<text x='1260' y='175' font-family='DejaVu Sans' font-size='12' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>5 V</text>
+<circle cx='1310' cy='145' r='9' fill='#ff1744'/>
+<text x='1310' y='175' font-family='DejaVu Sans' font-size='12' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>STIM</text>
+<rect x='1000' y='295' width='110' height='34' rx='6' fill='#eceff1' stroke='#8d4a12' stroke-width='3' />
+<circle cx='1031' cy='312' r='5' fill='#8d4a12'/>
+<circle cx='1047' cy='312' r='5' fill='#8d4a12'/>
+<circle cx='1063' cy='312' r='5' fill='#8d4a12'/>
+<circle cx='1079' cy='312' r='5' fill='#8d4a12'/>
+<text x='1055' y='347' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>COIL A1 A2 B1 B2</text>
+<rect x='1145' y='295' width='110' height='34' rx='6' fill='#eceff1' stroke='#212121' stroke-width='3' />
+<circle cx='1184' cy='312' r='5' fill='#212121'/>
+<circle cx='1200' cy='312' r='5' fill='#212121'/>
+<circle cx='1216' cy='312' r='5' fill='#212121'/>
+<text x='1200' y='347' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>HALL</text>
+<rect x='1290' y='295' width='110' height='34' rx='6' fill='#eceff1' stroke='#f9a825' stroke-width='3' />
+<circle cx='1329' cy='312' r='5' fill='#f9a825'/>
+<circle cx='1345' cy='312' r='5' fill='#f9a825'/>
+<circle cx='1361' cy='312' r='5' fill='#f9a825'/>
+<text x='1345' y='347' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>P1</text>
+<rect x='1435' y='295' width='110' height='34' rx='6' fill='#eceff1' stroke='#f9a825' stroke-width='3' />
+<circle cx='1474' cy='312' r='5' fill='#f9a825'/>
+<circle cx='1490' cy='312' r='5' fill='#f9a825'/>
+<circle cx='1506' cy='312' r='5' fill='#f9a825'/>
+<text x='1490' y='347' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>P2</text>
+<rect x='1580' y='295' width='110' height='34' rx='6' fill='#eceff1' stroke='#616161' stroke-width='3' />
+<circle cx='1619' cy='312' r='5' fill='#616161'/>
+<circle cx='1635' cy='312' r='5' fill='#616161'/>
+<circle cx='1651' cy='312' r='5' fill='#616161'/>
+<text x='1635' y='347' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>T COIL</text>
+<rect x='1000' y='367' width='110' height='34' rx='6' fill='#eceff1' stroke='#616161' stroke-width='3' />
+<circle cx='1039' cy='384' r='5' fill='#616161'/>
+<circle cx='1055' cy='384' r='5' fill='#616161'/>
+<circle cx='1071' cy='384' r='5' fill='#616161'/>
+<text x='1055' y='419' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>T BATH</text>
+<rect x='1145' y='367' width='110' height='34' rx='6' fill='#eceff1' stroke='#00838f' stroke-width='3' />
+<circle cx='1176' cy='384' r='5' fill='#00838f'/>
+<circle cx='1192' cy='384' r='5' fill='#00838f'/>
+<circle cx='1208' cy='384' r='5' fill='#00838f'/>
+<circle cx='1224' cy='384' r='5' fill='#00838f'/>
+<text x='1200' y='419' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>LOAD</text>
+<rect x='1290' y='367' width='110' height='34' rx='6' fill='#eceff1' stroke='#ef6c00' stroke-width='3' />
+<circle cx='1305' cy='384' r='5' fill='#ef6c00'/>
+<circle cx='1321' cy='384' r='5' fill='#ef6c00'/>
+<circle cx='1337' cy='384' r='5' fill='#ef6c00'/>
+<circle cx='1353' cy='384' r='5' fill='#ef6c00'/>
+<circle cx='1369' cy='384' r='5' fill='#ef6c00'/>
+<circle cx='1385' cy='384' r='5' fill='#ef6c00'/>
+<text x='1345' y='419' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>ECG</text>
+<rect x='1435' y='367' width='110' height='34' rx='6' fill='#eceff1' stroke='#6a1b9a' stroke-width='3' />
+<circle cx='1466' cy='384' r='5' fill='#6a1b9a'/>
+<circle cx='1482' cy='384' r='5' fill='#6a1b9a'/>
+<circle cx='1498' cy='384' r='5' fill='#6a1b9a'/>
+<circle cx='1514' cy='384' r='5' fill='#6a1b9a'/>
+<text x='1490' y='419' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>PPG</text>
+<rect x='1580' y='367' width='110' height='34' rx='6' fill='#eceff1' stroke='#c62828' stroke-width='3' />
+<circle cx='1627' cy='384' r='5' fill='#c62828'/>
+<circle cx='1643' cy='384' r='5' fill='#c62828'/>
+<text x='1635' y='419' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>CAM LED</text>
+<rect x='1000' y='439' width='110' height='34' rx='6' fill='#eceff1' stroke='#1565c0' stroke-width='3' />
+<circle cx='1047' cy='456' r='5' fill='#1565c0'/>
+<circle cx='1063' cy='456' r='5' fill='#1565c0'/>
+<text x='1055' y='491' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>PUMP 24V</text>
+<rect x='1145' y='439' width='110' height='34' rx='6' fill='#eceff1' stroke='#212121' stroke-width='3' />
+<circle cx='1192' cy='456' r='5' fill='#212121'/>
+<circle cx='1208' cy='456' r='5' fill='#212121'/>
+<text x='1200' y='491' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>24V IN</text>
+<rect x='1290' y='439' width='110' height='34' rx='6' fill='#eceff1' stroke='#1565c0' stroke-width='3' />
+<circle cx='1345' cy='456' r='5' fill='#1565c0'/>
+<text x='1345' y='491' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>USB</text>
+<text x='1350.0' y='545' font-family='DejaVu Sans' font-size='14' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>Inside: EMPULSE PCB + ESP32 · BTS7960 on a heatsink · 24 V PSU · fan</text>
+<text x='1350.0' y='567' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#1a1a1a' text-anchor='middle'>aviation (GX16) or JST-XH panel connectors; coil leads ≥1 mm² twisted pair</text>
+<text x='1350.0' y='589' font-family='DejaVu Sans' font-size='13' font-weight='normal' fill='#37474f' text-anchor='middle'>داخل الصندوق: اللوحة + ESP32 + مشغّل BTS7960 على مبدد حرارة + مزود 24 فولت + مروحة</text>
+<text x='1350' y='650' font-family='DejaVu Sans' font-size='20' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>C. Signal flow (مسار الإشارة)</text>
+<rect x='980' y='680' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1065' y='711' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>beat: ECG / PPG / P</text>
+<path d='M1150,705 L1173,705' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<rect x='1175' y='680' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1260' y='711' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>delay + width</text>
+<path d='M1345,705 L1368,705' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<rect x='1370' y='680' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1455' y='711' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>B target</text>
+<path d='M1540,705 L1563,705' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<rect x='1565' y='680' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1650' y='711' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>PI + Hall</text>
+<rect x='980' y='780' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1065' y='811' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>coil current</text>
+<path d='M1150,805 L1173,805' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<rect x='1175' y='780' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1260' y='811' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>vessel Δd (camera)</text>
+<path d='M1345,805 L1368,805' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<rect x='1370' y='780' width='170' height='50' rx='8' fill='#e3f2fd' stroke='#1565c0' stroke-width='2' />
+<text x='1455' y='811' font-family='DejaVu Sans' font-size='12' font-weight='bold' fill='#1a1a1a' text-anchor='middle'>adapt delay (ES)</text>
+<path d='M1640,730 L1640,755 L1065,755 L1065,778' fill='none' stroke='#1565c0' stroke-width='2' marker-end='url(#ar)'/>
+<path d='M1550,805 L1600,805 L1600,860 L960,860 L960,705 L978,705' fill='none' stroke='#2e7d32' stroke-width='2' stroke-dasharray='6,4' marker-end='url(#ar)'/>
+</svg>

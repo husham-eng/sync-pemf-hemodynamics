@@ -50,8 +50,8 @@ Item,Qty,References,Value,Footprint,Section,Notes
 49,1,,NC mushroom emergency stop (>=10 A),off-board,MODULES,J2
 50,1,,AD8232 ECG module + 3-lead cable + snap electrodes,off-board,MODULES,J13; use with ECG simulator by default
 51,1,,MAX30102 PPG module (finger clip),off-board,MODULES,J16 (I2C)
-52,1,,DRV5055A1 (or A2) Hall sensor on 3-wire lead,off-board,MODULES,"J8, at coil centre / vessel position"
-53,2,,MPX5050DP pressure sensor,off-board,MODULES,"J9/J10, upstream / downstream of segment"
+52,1,,DRV5055A3 Hall sensor on 3-wire lead (+-85 mT at 3.3 V; A2 = +-42 mT),off-board,MODULES,"J8, at coil centre / vessel position"
+53,2,,MPX5050GP (or DP) pressure sensor,off-board,MODULES,"J9/J10, upstream / downstream of segment"
 54,2,,DS18B20 waterproof probe,off-board,MODULES,"J11 coil temp, J12 bath temp"
 55,1,,HX711 + 1-5 kg load cell (optional isometric ring tension),off-board,MODULES,J15
 56,1,,12-24 V peristaltic / gear pump,off-board,MODULES,J5
